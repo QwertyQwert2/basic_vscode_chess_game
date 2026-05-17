@@ -1,0 +1,7 @@
+twoplayer-chess (1.0.0-1) focal; urgency=medium
+
+  * Initial release of Two-Player Chess application
+  * Features: Complete chess game logic with board flipping
+  * Supports local two-player games
+
+ -- Chess Dev <dev@chess.local>  Fri, 03 May 2026 12:00:00 +0000

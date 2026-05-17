@@ -1,0 +1,17 @@
+Source: twoplayer-chess
+Maintainer: Chess Dev <dev@chess.local>
+Homepage: https://chess.local
+Vcs-Git: https://chess.local/twoplayer-chess.git
+Section: games
+Priority: optional
+Standards-Version: 4.4.1
+Build-Depends: debhelper-compat (= 12), python3-all, python3-setuptools, python3-pyqt5, dh-python
+
+Package: twoplayer-chess
+Architecture: all
+Depends: ${python3:Depends}, python3-pyqt5
+Description: Two-player chess application with board flipping
+ A desktop chess game for two local players. After each move,
+ the board automatically flips 180 degrees to give the next
+ player the proper perspective, while the board position
+ remains intact. Complete chess rule implementation.

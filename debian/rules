@@ -1,0 +1,14 @@
+#!/usr/bin/make -f
+
+export DH_VERBOSE = 1
+
+override_dh_install:
+	dh_install
+	mkdir -p debian/twoplayer-chess/usr/bin
+	mkdir -p debian/twoplayer-chess/usr/lib/python3/dist-packages/twoplayer_chess
+	cp -r src/* debian/twoplayer-chess/usr/lib/python3/dist-packages/twoplayer_chess/
+	cp debian/twoplayer-chess.bin debian/twoplayer-chess/usr/bin/twoplayer-chess
+	chmod +x debian/twoplayer-chess/usr/bin/twoplayer-chess
+
+%:
+	dh $@
